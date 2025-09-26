@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Score visualizer</title>
+    <script src="https://d3js.org/d3.v4.min.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+<footer>© Work under construction 👷‍♂️ <br><br>by Mritunjay developer 💻<br>
+<br>📞 : 9004300707 <br><br>📧 : bhardwajmritunjay7@gmail.com <br><br>
+🌐: <a href="https://www.linkedin.com/in/mritunjay-b-9a0667249/" style="display: inline-block;">🔗linkdine </a> 
+<a href="https://github.com/mritunjay11?tab=repositories" style="display: inline-block;">🔗Github</a>
+</footer>
+<br>
+<br>
+<hr>
+
+    <form>
+        <div>
+            <label for="english">English:</label>
+            <input type="number" id="english" >
+        </div>
+        <div>
+            <label for="Maths">Maths:</label>
+            <input type="number" id="Maths"  >
+        </div>
+        <div>
+            <label for="Hindi">Hindi:</label>
+            <input type="number" id="Hindi"  >
+        </div>
+        <div>
+            <label for="history">History</label>
+            <input type="number" id="history"  >
+        </div>
+        <div>
+            <label for="geography">Geography:</label>
+            <input type="number" id="geography"  >
+        </div><br>
+        <div>
+            <button>click to Visualize</button>
+        </div>
+    </form>
+    <!-- <svg><rect x="0" y="0" width="100" height="100" />
+</svg>
+<svg width="200" height="250" >
+
+  <rect x="10" y="10" width="30" height="30" stroke="black" fill="transparent" stroke-width="5"/>
+  <rect x="60" y="10" rx="10" ry="10" width="30" height="30" stroke="black" fill="transparent" stroke-width="5"/>
+
+  <circle cx="25" cy="75" r="20" stroke="red" fill="transparent" stroke-width="5"/>
+  <ellipse cx="75" cy="75" rx="20" ry="5" stroke="red" fill="transparent" stroke-width="5"/>
+
+  <line x1="10" x2="50" y1="110" y2="150" stroke="orange" stroke-width="5"/>
+  <polyline points="60 110 65 120 70 115 75 130 80 125 85 140 90 135 95 150 100 145"
+      stroke="orange" fill="transparent" stroke-width="5"/>
+
+  <polygon points="50 160 55 180 70 180 60 190 65 205 50 195 35 205 40 190 30 180 45 180"
+      stroke="green" fill="transparent" stroke-width="5"/>
+
+  <path d="M20,230 Q40,205 50,230 T90,230" fill="none" stroke="blue" stroke-width="5"/>
+  
+</svg>
+<svg height="500" width="500" style="border: 2px solid black;">
+    <circle cx="250" cy="250" r="50" fill="pink" stroke="grey" stroke-width="3" fill-opacity="0"></circle>
+    <rect  x="225" y="350" height="100" width="200" rx="100" fill="pink" opacity="0.5"></rect>
+    <rect  x="300" y="350" height="100" width="200" rx="100" fill="pink" opacity="0.5"></rect>
+
+    <line x1="20" y1="20" x2="150" y2="150" stroke="red" stroke-width="1"></line>
+    <line x1="150" y1="150" x2="20" y2="150" stroke="black" stroke-width="1"></line>
+    <line x1="20" y1="150" x2="20" y2="20" stroke="blue" stroke-width="1"></line>
+
+    <line x1="250" y1="20" x2="150" y2="150"  stroke="red" stroke-width="1"></line>
+    <line x1="250" y1="20" x2="360" y2="150"  stroke="red" stroke-width="1"></line>
+    <line x1="360" y1="150" x2="150" y2="150"  stroke="red" stroke-width="1"></line>
+
+</svg>
+<svg width="600" height="500" style="border: 2px solid black;">
+    <polygon points="244,76 350,328 78,176 417,173 140,330"  style="fill:pink"></polygon>
+     <ellipse cx="300" cy="300" rx="60" ry="60" style="fill:black"/>
+    <ellipse cx="300" cy="300" rx="30" ry="30" style="fill:white"/> -->
+
+</svg>
+
+<!-- <svg width="700" height="700" style="border: 5px solid red">
+  <defs>
+    <pattern id="smallGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="black" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  Fill with grid
+  <rect width="700" height="700" fill="url(#smallGrid)" />
+</svg> -->
+
+
+<!-- <svg width="700" height="700" style="border: 5px solid red">
+    <g>
+        <line x1="0" y1="20"
+              x2="700" y2="20"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="40"
+              x2="700" y2="40"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="60"
+              x2="700" y2="60"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="80"
+              x2="700" y2="80"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="100"
+              x2="700" y2="100"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="120"
+              x2="700" y2="120"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="140"
+              x2="700" y2="140"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="160"
+              x2="700" y2="160"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="180"
+              x2="700" y2="180"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="200"
+              x2="700" y2="200"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="220"
+              x2="700" y2="220"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="240"
+              x2="700" y2="240"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="260"
+              x2="700" y2="260"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="280"
+              x2="700" y2="280"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="300"
+              x2="700" y2="300"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="320"
+              x2="700" y2="320"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="340"
+              x2="700" y2="340"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="360"
+              x2="700" y2="360"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="380"
+              x2="700" y2="380"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="400"
+              x2="700" y2="400"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="420"
+              x2="700" y2="420"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="440"
+              x2="700" y2="440"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="460"
+              x2="700" y2="460"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="480"
+              x2="700" y2="480"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="500"
+              x2="700" y2="500"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="520"
+              x2="700" y2="520"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="540"
+              x2="700" y2="540"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="560"
+              x2="700" y2="560"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="580"
+              x2="700" y2="580"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="600"
+              x2="700" y2="600"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="620"
+              x2="700" y2="620"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="640"
+              x2="700" y2="640"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="660"
+              x2="700" y2="660"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="680"
+              x2="700" y2="680"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="0" y1="700"
+              x2="700" y2="700"
+              stroke="black"
+              stroke-width=""/>
+        <line x1="20" y1="0"
+              x2="20" y2="700"
+              stroke="black"
+              stroke-width=""/>
+    </g>
+</svg>  -->
+
+<br>
+<br>
+</body>
+</html>
